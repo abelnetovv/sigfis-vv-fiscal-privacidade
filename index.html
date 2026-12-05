@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Política de Privacidade — SIGFIS VV - FISCAL</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.55;color:#1a1a1a;max-width:720px;margin:0 auto;padding:24px}
+h1{font-size:1.75rem;margin:0 0 .5rem}
+h2{font-size:1.2rem;margin:1.75rem 0 .5rem}
+.eyebrow{text-transform:uppercase;letter-spacing:.04em;font-size:.75rem;color:#555;margin:0}
+.lead{color:#333;margin:0 0 1.5rem}
+.muted{color:#666;font-size:.9rem}
+code{font-size:.9em;background:#f4f4f4;padding:.1em .3em;border-radius:3px}
+ul{padding-left:1.2rem}
+a{color:#0b57d0}
+</style>
+</head>
+<body>
+<p class="eyebrow">SIGFIS VV - FISCAL</p>
+<h1>Política de Privacidade</h1>
+<p class="lead">Aplicativo de fiscalização em campo da Prefeitura Municipal de Vila Velha. Esta página descreve o tratamento de dados confirmado no aplicativo e no serviço municipal.</p>
+
+<h2>Quem é o responsável</h2>
+<p>O aplicativo <strong>SIGFIS VV - FISCAL</strong> (pacote Android <code>br.gov.vilavelha.sigfis.sigfis_fiscal</code>) é operado pela <strong>Prefeitura Municipal de Vila Velha</strong>.</p>
+<p>O serviço usado pelo aplicativo está em <a href="https://sigfis.vilavelha.es.gov.br">https://sigfis.vilavelha.es.gov.br</a>. A API é <code>https://sigfis.vilavelha.es.gov.br/api/v1</code>. A comunicação com essa API usa HTTPS.</p>
+<p>Contato para assuntos de privacidade: Abel Neto, <a href="mailto:abelneto.dba@gmail.com">abelneto.dba@gmail.com</a>, telefone +55 27 99776-1232.</p>
+
+<h2>Conta de acesso</h2>
+<p>O aplicativo não cria conta. O acesso é feito com uma conta profissional criada fora do aplicativo, pela administração municipal, no perfil Fiscal. Sem esse login não é possível usar as funções de fiscalização.</p>
+<p>No login, o aplicativo envia o e-mail e a senha à API municipal e recebe, entre outros dados, nome, e-mail e identificador do usuário. O token de sessão fica guardado no armazenamento seguro do aparelho. O e-mail pode ser lembrado no aparelho se a pessoa marcar essa opção.</p>
+<p>O desbloqueio biométrico é opcional, só aparece depois do primeiro login e pode ser ignorado. A biometria é conferida no próprio aparelho e não é enviada à API municipal.</p>
+
+<h2>Dados tratados e finalidade</h2>
+<p>Os dados abaixo são usados para a atividade de fiscalização municipal: ordens de serviço, lavratura, fotos, documentos e sincronização do trabalho de campo.</p>
+<ul>
+<li><strong>Nome, e-mail e identificador do usuário.</strong> Identificam a conta e o fiscal responsável pelos registros enviados à API municipal.</li>
+<li><strong>Local aproximado e local exato.</strong> Registram onde o trabalho de campo foi feito, enquanto o aplicativo está em uso, e são enviados à API municipal. Ao abrir o mapa, a área visualizada é pedida a <code>https://tile.openstreetmap.org</code>. Se a pessoa abre o ponto no mapa externo, a coordenada ou o endereço vai para o Google Maps. A pessoa pode negar a permissão de localização do aparelho.</li>
+<li><strong>Fotos, vídeos e arquivos.</strong> Podem ser capturados ou escolhidos no aparelho e enviados à API municipal como parte do registro fiscal. A pessoa escolhe quando anexar esse material.</li>
+<li><strong>Texto e demais registros produzidos pelo fiscal.</strong> Autos, descrições e outros conteúdos escritos no aplicativo são sincronizados com a API municipal.</li>
+<li><strong>Áudio do ditado.</strong> O microfone é usado só quando a pessoa dita um texto. O aplicativo usa o reconhecimento de voz do aparelho (<code>speech_to_text</code> / SpeechRecognizer) sem exigir reconhecimento apenas local. O áudio pode ser enviado ao serviço de reconhecimento do Google para virar texto. O aplicativo não guarda a gravação; o texto reconhecido pode entrar no documento e ser enviado à API municipal. A pessoa pode negar a permissão de microfone.</li>
+</ul>
+
+<h2>Compartilhamento</h2>
+<p>Os registros de fiscalização são enviados à API da Prefeitura Municipal de Vila Velha, por HTTPS. O aplicativo não tem anúncios, não usa identificador de publicidade e não tem compras no aplicativo.</p>
+<p>Quando um mapa é aberto, os blocos do mapa são pedidos a <code>https://tile.openstreetmap.org</code>. Esse pedido revela a área visualizada ao serviço de mapas OpenStreetMap.</p>
+<p>Se a pessoa escolher abrir um ponto no aplicativo de mapas, o aplicativo pode abrir o Google Maps com a latitude e a longitude ou com o endereço.</p>
+<p>A impressão Bluetooth envia o documento à impressora escolhida no aparelho, pela conexão local, e não a um serviço de nuvem.</p>
+<p>O áudio do ditado pode ser tratado pelo reconhecimento de voz do Google, como descrito acima.</p>
+
+<h2>Armazenamento e segurança</h2>
+<p>Os registros enviados ficam no servidor da Prefeitura para a atividade de fiscalização. O aplicativo não aplica exclusão automática, porque nenhum prazo de guarda está definido no código. Parte do trabalho pode ficar no aparelho até a sincronização. Tokens de sessão ficam no armazenamento seguro do aparelho. A transmissão à API municipal usa HTTPS.</p>
+
+<h2>Direitos do titular</h2>
+<p>A Lei Geral de Proteção de Dados (Lei nº 13.709/2018) assegura, entre outros, os direitos de confirmação e acesso, correção, anonimização, bloqueio ou eliminação de dados desnecessários, portabilidade, informação sobre compartilhamento e revogação do consentimento, quando a lei aplicar essas hipóteses.</p>
+<p>O aplicativo não tem uma função para pedir exclusão da conta ou dos dados. A conta é criada fora do aplicativo. Pedidos e dúvidas de privacidade podem ser enviados ao contato indicado nesta página. O envio da mensagem não significa que o aplicativo execute a exclusão.</p>
+
+<p class="muted">Texto elaborado em 3 de dezembro de 2026 com base no comportamento do aplicativo SIGFIS VV - FISCAL. Espelho público para análise do Google Play (o conteúdo canônico no ambiente municipal é <a href="https://sigfis.vilavelha.es.gov.br/privacidade">https://sigfis.vilavelha.es.gov.br/privacidade</a>).</p>
+</body>
+</html>
